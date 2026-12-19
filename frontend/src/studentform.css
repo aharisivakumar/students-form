@@ -1,0 +1,13 @@
+.student-form{
+    width:400px;
+    padding:20px;
+    background: white;
+    border-radius: 10px;
+}
+.student-input{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid grey;
+    border-radius: 5px;
+}

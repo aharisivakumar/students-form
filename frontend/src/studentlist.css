@@ -1,0 +1,10 @@
+.student-table{
+    width: 100%;
+    border-collapse: collapse;
+}
+.student-table th,
+.student-table td{
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
