@@ -6,10 +6,11 @@ function StudentList({refresh}){
     async function loadStudents(){
         try{
             const response=await getStudents();
+            console.log("API Response:",response.data);
             setStudents(response.data);
         }
         catch(error){
-            console.log(error);
+            console.log("Error:",error);
         }
     }
     useEffect(()=>{
