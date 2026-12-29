@@ -1,10 +1,10 @@
 import axios from "axios"
 const API=axios.create({baseURL:process.env.REACT_APP_API_URL});
 export const getStudents=()=>
-API.get("/");
+API.get("/api/students");
 export const addStudent=(data)=>
-API.post("/",data);
+API.post("/api/students",data);
 export const updateStudent=(id,data)=>
-API.put(`/${id}`,data);
+API.put(`api/students/${id}`,data);
 export const deleteStudent=(id,data)=>
-API.delete(`/${id}`);
+API.delete(`api/students/${id}`);
